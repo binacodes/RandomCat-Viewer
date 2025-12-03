@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/RandomCat-Viewer/static/css/main.29a0d2ad.css",
+    "main.js": "/RandomCat-Viewer/static/js/main.c2c60b36.js",
+    "static/js/453.856b2aee.chunk.js": "/RandomCat-Viewer/static/js/453.856b2aee.chunk.js",
+    "index.html": "/RandomCat-Viewer/index.html",
+    "main.29a0d2ad.css.map": "/RandomCat-Viewer/static/css/main.29a0d2ad.css.map",
+    "main.c2c60b36.js.map": "/RandomCat-Viewer/static/js/main.c2c60b36.js.map",
+    "453.856b2aee.chunk.js.map": "/RandomCat-Viewer/static/js/453.856b2aee.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.29a0d2ad.css",
+    "static/js/main.c2c60b36.js"
+  ]
+}
